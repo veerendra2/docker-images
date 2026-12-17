@@ -1,4 +1,3 @@
-# Temporary CI trigger for runner verification
 FROM alpine
 
 WORKDIR /secrets
