@@ -9,7 +9,7 @@ on:
 jobs:
   custom-builds:
     name: Custom Docker Build
-    runs-on: namespace-profile-docker-images
+    runs-on: ubuntu-latest
     steps:
       - name: Checkout Code
         uses: actions/checkout@v7
